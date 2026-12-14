@@ -1,0 +1,13 @@
+p {
+    color: black;
+    font-family: 'Futura PT', Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: hsla(19, 100%, 44%, 1);
+    text-decoration: wavy;
+}
+
+.hidden {
+    color: black;
+}
